@@ -10,10 +10,26 @@ Open locally:
 tokyo/index.html
 ```
 
-If deployed with GitHub Pages, the Tokyo itinerary will be available at:
+## Deploy on Vercel
+
+Import this repository in Vercel:
 
 ```text
-https://optimized-technologies.github.io/travel-buddy-itineraries/tokyo/
+https://github.com/Optimized-Technologies/travel-buddy-itineraries
+```
+
+Recommended Vercel settings:
+
+- Framework Preset: Other
+- Root Directory: `.`
+- Build Command: leave blank
+- Output Directory: leave blank
+- Install Command: leave blank
+
+After deployment, the root page redirects to:
+
+```text
+/tokyo/
 ```
 
 The Tokyo page is standalone: fonts and photos are embedded so the itinerary can be shared without missing local image files.
